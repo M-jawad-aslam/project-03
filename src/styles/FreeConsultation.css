@@ -1,0 +1,113 @@
+.consult-page {
+  background:#ffb400;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+/* Hero Banner */
+.hero-banner {
+  height: 300px;
+  background: linear-gradient(135deg, #000, #444, #ffb400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero-content h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 18px;
+}
+
+/* Form Section */
+.consult-form-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 32px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.description {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  color: #555;
+}
+
+.consult-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #ffb400;
+  outline: none;
+}
+
+.hero-btn {
+  background-color: #ffb400;
+  border: none;
+  color: black;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .consult-form {
+    padding: 25px;
+  }
+}

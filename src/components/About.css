@@ -1,0 +1,88 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Page Container */
+.page-container {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 40px;
+  background:#ffd700;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Headings */
+.page-container h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #2e2e2e;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #ffd700;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.page-container h2 {
+  font-size: 1.6rem;
+  color: #444;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+/* Paragraphs */
+.page-container p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+}
+
+/* List */
+.page-container ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.page-container li {
+  background: #fff;
+  border-left: 4px solid #ffd700;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: transform 0.2s ease, background 0.3s;
+}
+
+.page-container li:hover {
+  background: #fff3b0;
+  transform: translateX(6px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-container {
+    margin: 40px 20px;
+    padding: 30px;
+  }
+
+  .page-container h1 {
+    font-size: 2rem;
+  }
+}
